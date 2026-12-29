@@ -11,9 +11,9 @@ on:
         default: 'MAMBAF405US_I2C'
         type: string
       create_release:
-        description: 'Create a GitHub release with the built hex artifact'
+        description: 'Create a GitHub pre-release with the built hex artifact'
         required: false
-        default: false
+        default: true
         type: boolean
       release_name:
         description: 'Custom release name/tag (leave blank for automatic)'
