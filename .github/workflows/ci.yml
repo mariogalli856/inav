@@ -8,6 +8,7 @@ on:
       target:
         description: 'Specific target to build (leave blank for all/auto)'
         required: false
+        default: 'MAMBAF405US_I2C'
         type: string
       create_release:
         description: 'Create a GitHub release with the built hex artifact'
