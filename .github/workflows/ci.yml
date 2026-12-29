@@ -1,4 +1,4 @@
-name: Build firmware
+name: Build firmware (main)
 # Don't enable CI on push, just on PR. If you
 # are working on the main repo and want to trigger
 # a CI build submit a draft PR.
@@ -6,8 +6,8 @@ on:
   workflow_dispatch:
     inputs:
       target:
-        description: 'Specific target to build (leave blank for all/auto)'
-        required: false
+        description: 'Specific target to build'
+        required: true
         default: 'MAMBAF405US_I2C'
         type: string
       create_release:
